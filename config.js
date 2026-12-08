@@ -33,20 +33,10 @@ window.UNIT_1_TITLE = window.UNIT_1_TYPE;
 window.UNIT_1_SIZE = "Plot: 2,368 Sq. Ft.\nSBU: 4,432 Sq. Ft.";
 window.UNIT_1_PRICE = window.PROJECT_PRICE;
 
-window.UNIT_2_TYPE = "5 BHK Palatial Villa";
+window.UNIT_2_TYPE = "Carnation 4 BHK";
 window.UNIT_2_TITLE = window.UNIT_2_TYPE;
-window.UNIT_2_SIZE = "On Request";
-window.UNIT_2_PRICE = "₹ 6.5 Cr*";
-
-window.UNIT_3_TYPE = "BlueBell";
-window.UNIT_3_TITLE = window.UNIT_3_TYPE;
-window.UNIT_3_SIZE = "Land: 2,368 Sq. Ft.\nBUA: 4,432 Sq. Ft.";
-window.UNIT_3_PRICE = "₹ 6.96 Cr*";
-
-window.UNIT_4_TYPE = "Carnation";
-window.UNIT_4_TITLE = window.UNIT_4_TYPE;
-window.UNIT_4_SIZE = "Land: 2,112 Sq. Ft.\nBUA: 3,750 Sq. Ft.";
-window.UNIT_4_PRICE = "₹ 6.09 Cr*";
+window.UNIT_2_SIZE = "Land: 2,112 Sq. Ft.\nBUA: 3,750 Sq. Ft.";
+window.UNIT_2_PRICE = "₹ 6.09 Cr*";
 
 window.MAP_EMBED_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.0158149165422!2d77.7530216!3d12.9067045!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae0d00739134ab%3A0x9644cff9e0cc28ba!2sNVT%20Whispering%20Hues!5e0!3m2!1sen!2sin!4v1796715844496!5m2!1sen!2sin";
 window.MAP_LABEL = window.PROJECT_LOCATION;

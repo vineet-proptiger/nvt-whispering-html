@@ -13,7 +13,7 @@ window.THEME_COLORS = {
 // 2. Backend API & Google Sheet Settings & Project Variables
 // ===============================================================
 window.PROJECT_ID = "3528423";
-window.PROJECT_NAME = "NVT Whispering Hues";
+window.PROJECT_NAME = "NVT Whispering Hues Villas";
 window.PROJECT_SHORT_NAME = window.PROJECT_NAME;
 window.DEVELOPER_NAME = "NVT Quality Lifestyle";
 window.CITY_ID = "1";
@@ -21,7 +21,7 @@ window.CITY_DISPLAY = "Bangalore";
 window.CITY_SLUG = "bangalore";
 window.PROJECT_LOCATION = "Gunjur, Sarjapur Bangalore";
 window.PROJECT_PRICE = "₹ 6.96 Cr*";
-window.PROJECT_CONFIG = "4/5 BHK Villas";
+window.PROJECT_CONFIG = "4.5 BHK Villas";
 window.PROJECT_STATUS = "New Launch";
 window.LAND_PARCEL = "10.52 Acres";
 window.TOWERS_INFO = "123 Villas";

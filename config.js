@@ -9,7 +9,7 @@ window.THEME_COLORS = {
   text: "#4A4846"          
 };
 
-// ===============================================================
+
 // 2. Backend API & Google Sheet Settings & Project Variables
 // ===============================================================
 window.PROJECT_ID = "3528423";
